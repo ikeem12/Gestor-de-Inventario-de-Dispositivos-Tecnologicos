@@ -1,0 +1,19 @@
+# Gestor de Inventario de Dispositivos Tecnológicos
+
+Aplicación por consola en Java que permite gestionar dispositivos electrónicos como computadoras, televisores e impresoras. Se pueden registrar, encender, apagar y conectar por Bluetooth (si aplica).
+
+## Tecnologías
+- Java
+- Programación orientada a objetos (POO)
+- Uso de interfaces, herencia, `instanceof`
+- Lógica separada por capas (modelo, servicios, consola, utilidades)
+
+## Estructura del Proyecto
+- `model/` → Clases base de los dispositivos
+- `service/` → Lógica de negocio
+- `utils/` → Herramientas de consola, barras de carga, etc.
+- `interfaces/` → Comportamientos compartidos (Bluetooth)
+- `ConsoleMenu` → Menú principal de interacción por consola
+
+## Cómo correrlo
+Compila y ejecuta el archivo `Main.java` (o `ConsoleMenu.showMenu()` desde tu `main()`).
